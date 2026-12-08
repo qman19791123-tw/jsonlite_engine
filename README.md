@@ -34,12 +34,6 @@ JSONLite Engine 是單機、單程序、嵌入式優先的 JSONB 文件資料庫
 pip install -e .
 ```
 
-從 PyPI 安裝（發佈後）：
-
-```powershell
-pip install jsonlite-engine
-```
-
 Python 匯入名稱：
 
 ```python
@@ -232,11 +226,7 @@ From source:
 pip install -e .
 ```
 
-From PyPI after release:
 
-```powershell
-pip install jsonlite-engine
-```
 
 Import name:
 
