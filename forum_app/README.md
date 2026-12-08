@@ -10,7 +10,6 @@ A lightweight forum demo built with the Python standard library and JSONLite Eng
 ### 啟動
 
 ```powershell
-cd D:\code\test\aa123
 python forum_app\server.py
 ```
 
@@ -175,7 +174,6 @@ database/forum/
 ### Run
 
 ```powershell
-cd D:\code\test\aa123
 python forum_app\server.py
 ```
 
