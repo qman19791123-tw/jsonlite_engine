@@ -95,7 +95,6 @@ python db_manager\app.py database\forum
 ### Run
 
 ```powershell
-cd D:\code\test\aa123
 python db_manager\app.py
 ```
 
