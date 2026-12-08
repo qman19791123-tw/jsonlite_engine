@@ -10,7 +10,6 @@ A desktop database manager built with the Python standard library and Tkinter.
 ### 啟動
 
 ```powershell
-cd D:\code\test\aa123
 python db_manager\app.py
 ```
 
