@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17283e">
+  <meta name="description" content="云谷论坛：轻量、清爽的社区论坛，支持版块、发帖、回复、点赞与用户管理。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317283e'/%3E%3Ctext x='32' y='44' font-size='34' font-family='sans-serif' fill='white' text-anchor='middle'%3E%E4%BA%91%3C/text%3E%3C/svg%3E">
+  <title>云谷论坛</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark">云</span>
+        <span class="brand-text"><strong>云谷论坛</strong><small>Nebula Forum</small></span>
+      </a>
+      <form class="search" id="searchForm" role="search">
+        <input id="searchInput" type="search" placeholder="搜索帖子标题或内容…" aria-label="搜索帖子" autocomplete="off">
+        <button class="search-btn" type="submit">搜索</button>
+      </form>
+      <nav class="user-nav" id="userNav" aria-label="用户导航"></nav>
+    </div>
+  </header>
+
+  <main class="app" id="app"></main>
+
+  <footer class="site-foot">云谷论坛 · Python 标准库 + jsonlite 构建的轻量社区</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

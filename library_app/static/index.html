@@ -1,0 +1,100 @@
+<!doctype>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>云谷图书馆</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="login-screen" id="loginScreen">
+    <form class="login-card" id="loginForm">
+      <div class="brand-mark login-mark">云</div>
+      <h2>云谷图书馆</h2>
+      <p>请登录管理系统</p>
+      <label>用户名<input name="username" value="admin" autocomplete="username" required></label>
+      <label>密码<input name="password" type="password" value="admin123" autocomplete="current-password" required></label>
+      <button class="primary login-button">登录</button>
+      <small>默认账号：admin / admin123</small>
+    </form>
+  </div>
+
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">云</span><div><strong>云谷图书馆</strong><small>Library System</small></div></div>
+    <nav>
+      <button class="nav-item active" data-page="dashboard">概览</button>
+      <button class="nav-item" data-page="books">图书管理</button>
+      <button class="nav-item" data-page="members">读者管理</button>
+      <button class="nav-item" data-page="loans">借阅管理</button>
+    </nav>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div><p class="eyebrow">图书馆运营中心</p><h1 id="pageTitle">系统概览</h1></div>
+      <button class="primary" id="openBookDialog">添加图书</button>
+    </header>
+
+    <section class="page active" id="dashboard">
+      <div class="stats" id="stats"></div>
+      <div class="grid-two">
+        <article class="panel"><div class="panel-head"><h2>馆藏图书</h2></div><div id="recentBooks" class="table-wrap"></div></article>
+        <article class="panel"><div class="panel-head"><h2>借阅记录</h2></div><div id="recentLoans" class="table-wrap"></div></article>
+      </div>
+    </section>
+
+    <section class="page" id="books">
+      <div class="toolbar"><input id="bookSearch" placeholder="搜索书名或 ISBN"><button id="openBookDialog2" class="secondary">添加图书</button></div>
+      <article class="panel"><div id="bookTable" class="table-wrap"></div></article>
+    </section>
+
+    <section class="page" id="members">
+      <div class="toolbar"><input id="memberSearch" placeholder="搜索读者"><button id="openMemberDialog" class="secondary">添加读者</button></div>
+      <article class="panel"><div id="memberTable" class="table-wrap"></div></article>
+    </section>
+
+    <section class="page" id="loans">
+      <div class="toolbar"><button id="openLoanDialog" class="secondary">办理借阅</button></div>
+      <article class="panel"><div id="loanTable" class="table-wrap"></div></article>
+    </section>
+  </main>
+
+  <dialog id="bookDialog">
+    <form id="bookForm">
+      <h2>添加图书</h2>
+      <div class="form-grid">
+        <label>书名<input name="title" required></label><label>ISBN<input name="isbn" required></label>
+        <label>作者<input name="author_name" required></label><label>分类<input name="category_name" required></label>
+        <label>出版社<input name="publisher"></label><label>价格<input name="price" type="number" min="0" step="0.01" value="0"></label>
+        <label>库存<input name="copies" type="number" min="1" value="1"></label>
+      </div>
+      <div class="dialog-actions"><button type="button" class="text" data-close="bookDialog">取消</button><button class="primary">保存图书</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="memberDialog">
+    <form id="memberForm">
+      <h2>添加读者</h2>
+      <div class="form-grid">
+        <label>读者编号<input name="member_no" required></label><label>姓名<input name="name" required></label>
+        <label>手机<input name="phone"></label><label>邮箱<input name="email" required></label>
+      </div>
+      <div class="dialog-actions"><button type="button" class="text" data-close="memberDialog">取消</button><button class="primary">保存读者</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="loanDialog">
+    <form id="loanForm">
+      <h2>办理借阅</h2>
+      <div class="form-grid">
+        <label>读者<select name="member_id" id="loanMember" required></select></label>
+        <label>图书<select name="book_id" id="loanBook" required></select></label>
+      </div>
+      <div class="dialog-actions"><button type="button" class="text" data-close="loanDialog">取消</button><button class="primary">确认借阅</button></div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
