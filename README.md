@@ -17,6 +17,19 @@
 - 配置文件驅動：`--config config.json` 或 `JSONLITE_CONFIG`（改配置只需重啟）
 - 通用邊界：引擎不內置任何業務表名、欄位名、檢索欄位或種子資料；schema 由應用層透過 `POST /api/schema/ensure` 推送
 
+
+## 文檔
+
+- [快速開始](docs/QUICKSTART.md)
+- [CLI 使用](docs/CLI.md)
+- [HTTP API 參考](docs/HTTP_API.md)
+- [配置文件](docs/CONFIG.md)
+- [部署指南](docs/DEPLOYMENT.md)
+- [維運與備份](docs/OPERATIONS.md)
+- [Python 使用](docs/PYTHON_CLIENT.md)
+- [架構概覽](docs/ARCHITECTURE.md)
+- [範例程式](examples/python_client.py) / [curl 快速範例](examples/curl_quickstart.sh)
+
 ## 建置
 
 ```bash
