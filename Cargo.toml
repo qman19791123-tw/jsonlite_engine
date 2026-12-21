@@ -1,0 +1,33 @@
+[package]
+name = "jsonlite_engine_rs"
+version = "0.2.0"
+edition = "2021"
+description = "轻量嵌入式 JSON 文档数据库引擎（WAL / 索引 / FTS / 原子批次 / 备份）"
+license = "MIT"
+
+[lib]
+name = "jsonlite_engine_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "jsonlite"
+path = "src/main.rs"
+
+[dependencies]
+crc32fast = "1"
+uuid = { version = "1", features = ["v4"] }
+parking_lot = "0.12"
+blake2 = "0.10"
+fs2 = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rust_decimal = "1"
+chrono = "0.4"
+flate2 = "1"
+tantivy = "0.27"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "unwind"

@@ -1,10 +1,18 @@
-__pycache__/
-*.py[cod]
-*.tmp
+/target/
+/data/
+/database/
+/dist/
+/backups/
+/uploads/
+/logs/
 *.log
-build/
-dist/
-*.egg-info/
-.ruff_cache/
+*.wal
+*.jdb
+*.blob
+.env
 .venv/
-database/
+__pycache__/
+*.pyc
+# internal planning / credential docs (never publish)
+SSL_ACCESS_PLAN.md
+GIT_BACKUP_PLAN.md

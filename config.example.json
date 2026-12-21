@@ -1,0 +1,26 @@
+{
+  "storage": {
+    "cacheBytes": 134217728,
+    "memtableBytes": 16777216,
+    "walBytes": 4194304,
+    "blobThreshold": 150,
+    "syncWrites": true,
+    "compactSegments": 8,
+    "indexSaveIntervalSecs": 30
+  },
+  "backup": {
+    "dir": "./backups",
+    "intervalSecs": 300,
+    "keep": 7
+  },
+  "writeQueue": {
+    "maxCommands": 1024,
+    "maxBytes": 33554432,
+    "batchMax": 200,
+    "batchWindowMs": 3,
+    "submitTimeoutMs": 5000
+  },
+  "server": {
+    "http": "127.0.0.1:8787"
+  }
+}
